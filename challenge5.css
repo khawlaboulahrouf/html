@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #afe4b4;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* container principal */
+.gallerie{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* chaque plan = ligne مستقلة */
+.plan1, .plan2, .plan3 ,.plan4 ,.plan5{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* style des photos */
+.gallerie img{
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform .3s;
+}
+
+.gallerie img:hover{
+    transform: scale(1.05);
+}
