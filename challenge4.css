@@ -59,22 +59,18 @@
             transition: 0.3s;
         }
 
-        /* Checkbox pour contrôler l'état du menu (caché) */
         #menu-toggle {
             display: none;
         }
 
-        /* Version mobile */
         @media (max-width: 768px) {
-            /* Afficher le bouton hamburger */
             .hamburger {
                 display: flex;
             }
 
-            /* Cacher les liens par défaut */
             .nav-links {
                 position: fixed;
-                top: 60px; /* Hauteur de la navbar */
+                top: 60px; 
                 left: 0;
                 width: 100%;
                 background-color: #333;
@@ -89,14 +85,12 @@
                 z-index: 100;
             }
 
-            /* Quand le menu est coché (ouvert) */
             #menu-toggle:checked ~ .nav-links {
                 transform: translateY(0);
                 opacity: 1;
                 visibility: visible;
             }
 
-            /* Animation du bouton hamburger vers croix */
             #menu-toggle:checked ~ .hamburger span:nth-child(1) {
                 transform: rotate(45deg) translate(5px, 5px);
             }

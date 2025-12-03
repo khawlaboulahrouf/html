@@ -10,21 +10,18 @@ body{
     padding: 20px;
 }
 
-/* container principal */
 .gallerie{
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
-/* chaque plan = ligne مستقلة */
 .plan1, .plan2, .plan3 ,.plan4 ,.plan5{
     display: flex;
     justify-content: center;
     gap: 20px;
 }
 
-/* style des photos */
 .gallerie img{
     width: 200px;
     height: 150px;
